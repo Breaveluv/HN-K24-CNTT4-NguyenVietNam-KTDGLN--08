@@ -1,0 +1,10 @@
+
+Câu 1:
+-thiếu phần thuộc tính trạng thái chuyến đi ở phần khai báo class CompleteRideRequestDTO ( bên dưới thì cập nhật trạng tháu hoàn thành của chuyến xe)
+-thiếu phần thuộc tính Fare ở phần khai báo class CompleteRideRequestDTO ( bên dưới thì cập nhật giá cước của chuyến xe)
+
+Câu 2:Với mỗi lỗi chỉ ra ở câu 1, em sẽ đề xuất cách khắc phục như sau:
+- Đối với lỗi thiếu thuộc tính trạng thái chuyến đi: Em sẽ thêm thuộc tính `status` vào class `CompleteRideRequestDTO` và cập nhật giá trị của nó khi chuyến đi hoàn thành.
+- Đối với lỗi thiếu thuộc tính Fare: Em sẽ thêm thuộc tính `fare` vào class `CompleteRideRequestDTO` và cập nhật giá trị của nó khi chuyến đi hoàn thành.
+
+Câu 3: Nếu phải chọn 1 giải pháp ưu tiên sửa trước tiên , em sẽ chọn sửa lỗi thiếu thuộc tính trạng thái chuyến đi trước tiên .Vì trạng thái chuyến đi là thông tin quan trọng để xác định xem chuyến đi đã hoàn thành hay chưa, và nó ảnh hưởng trực tiếp đến các chức năng khác trong hệ thống. Việc cập nhật trạng thái chuyến đi sẽ giúp hệ thống hoạt động chính xác hơn và tránh các lỗi liên quan đến việc xử lý các chuyến đi chưa hoàn thành.
